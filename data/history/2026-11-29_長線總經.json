@@ -1,0 +1,176 @@
+{
+  "updated_at_utc": "2026-11-29 09:57:42 (TW)",
+  "title": "台灣長線總經觀察 2026-11-29",
+  "report_type": "weekly_macro",
+  "model": "gemini-2.5-flash",
+  "model_requested": "gemini-2.5-flash",
+  "gemini_requests_this_run": 1,
+  "generation_status": "snapshot_fallback",
+  "generation_error": "Gemini API 呼叫失敗",
+  "report": "🧭 【長線總經資料快照】\n本次未取得 AI 文字整理；以下保留原始長週期資料。資料變動不代表因果，也不構成投資建議。\n\n🌡️ 【經濟指標】\n- 美國 CPI 年增率：4.08%（年增率；資料日 2026-10-01）；約三個月變動 +0.78 個百分點\n- 美國核心 CPI 年增率：2.87%（年增率；資料日 2026-10-01）；約三個月變動 +0.40 個百分點\n- 美國失業率：4.10%（最新值；資料日 2026-10-01）；約三個月變動 +0.00 個百分點\n- 美國工業生產年增率：1.66%（年增率；資料日 2026-10-01）；約三個月變動 +0.74 個百分點\n- 聯邦基金利率：3.88%（最新值；資料日 2026-10-01）；約三個月變動 +0.25 個百分點\n- 美債 10Y−2Y 利差：0.25百分點（最新值；資料日 2026-11-27）；約三個月變動 -0.08 百分點\n\n📈 【市場長週期趨勢】\n- 台灣加權指數：最近值 39308.08，3m -14.50%；6m -11.18%；12m +43.41%，資料日 2026-11-27\n- S&P 500：最近值 7297.49，3m -5.61%；6m -2.96%；12m +7.12%，資料日 2026-11-27\n- 美元／台幣：最近值 32.92，3m +3.50%；6m +4.68%；12m +4.87%，資料日 2026-11-27\n- 美元指數 DXY：最近值 104.01，3m +4.89%；6m +4.84%；12m +4.43%，資料日 2026-11-27\n- 美國 10 年期公債殖利率：最近值 4.94，3m +26bp；6m +45bp；12m +94bp，資料日 2026-11-27\n\n系統狀態：Gemini 報告未生成（Gemini API 呼叫失敗）。",
+  "narration": {
+    "status": "ready",
+    "voice": "zh-TW-HsiaoChenNeural",
+    "release_tag": "xiaozhen-narration",
+    "asset_name": "xiaozhen-weekly-macro-2026-11-29.mp3",
+    "local_path": "data/audio/xiaozhen-weekly-macro-2026-11-29.mp3",
+    "public_url": "https://github.com/flyer19820218/try_agents/releases/download/xiaozhen-narration/xiaozhen-weekly-macro-2026-11-29.mp3?v=20261129095742"
+  },
+  "macro_snapshot": {
+    "economic_indicators": [
+      {
+        "id": "CPIAUCSL",
+        "label": "美國 CPI 年增率",
+        "unit": "%",
+        "source": "FRED",
+        "source_url": "https://fred.stlouisfed.org/series/CPIAUCSL",
+        "status": "available",
+        "as_of": "2026-10-01",
+        "latest": 337.48,
+        "display_value": 4.08,
+        "display_label": "年增率",
+        "change_3m": 0.78,
+        "change_3m_unit": "個百分點"
+      },
+      {
+        "id": "CPILFESL",
+        "label": "美國核心 CPI 年增率",
+        "unit": "%",
+        "source": "FRED",
+        "source_url": "https://fred.stlouisfed.org/series/CPILFESL",
+        "status": "available",
+        "as_of": "2026-10-01",
+        "latest": 339.9,
+        "display_value": 2.87,
+        "display_label": "年增率",
+        "change_3m": 0.4,
+        "change_3m_unit": "個百分點"
+      },
+      {
+        "id": "UNRATE",
+        "label": "美國失業率",
+        "unit": "%",
+        "source": "FRED",
+        "source_url": "https://fred.stlouisfed.org/series/UNRATE",
+        "status": "available",
+        "as_of": "2026-10-01",
+        "latest": 4.1,
+        "display_value": 4.1,
+        "display_label": "最新值",
+        "change_3m": 0.0,
+        "change_3m_unit": "個百分點"
+      },
+      {
+        "id": "INDPRO",
+        "label": "美國工業生產年增率",
+        "unit": "%",
+        "source": "FRED",
+        "source_url": "https://fred.stlouisfed.org/series/INDPRO",
+        "status": "available",
+        "as_of": "2026-10-01",
+        "latest": 102.24,
+        "display_value": 1.66,
+        "display_label": "年增率",
+        "change_3m": 0.74,
+        "change_3m_unit": "個百分點"
+      },
+      {
+        "id": "FEDFUNDS",
+        "label": "聯邦基金利率",
+        "unit": "%",
+        "source": "FRED",
+        "source_url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+        "status": "available",
+        "as_of": "2026-10-01",
+        "latest": 3.88,
+        "display_value": 3.88,
+        "display_label": "最新值",
+        "change_3m": 0.25,
+        "change_3m_unit": "個百分點"
+      },
+      {
+        "id": "T10Y2Y",
+        "label": "美債 10Y−2Y 利差",
+        "unit": "百分點",
+        "source": "FRED",
+        "source_url": "https://fred.stlouisfed.org/series/T10Y2Y",
+        "status": "available",
+        "as_of": "2026-11-27",
+        "latest": 0.25,
+        "display_value": 0.25,
+        "display_label": "最新值",
+        "change_3m": -0.08,
+        "change_3m_unit": "百分點"
+      }
+    ],
+    "market_trends": [
+      {
+        "symbol": "^TWII",
+        "label": "台灣加權指數",
+        "category": "市場",
+        "source": "Yahoo Finance",
+        "status": "available",
+        "as_of": "2026-11-27",
+        "latest": 39308.08,
+        "change_3m_pct": -14.5,
+        "change_6m_pct": -11.18,
+        "change_12m_pct": 43.41
+      },
+      {
+        "symbol": "^GSPC",
+        "label": "S&P 500",
+        "category": "市場",
+        "source": "Yahoo Finance",
+        "status": "available",
+        "as_of": "2026-11-27",
+        "latest": 7297.49,
+        "change_3m_pct": -5.61,
+        "change_6m_pct": -2.96,
+        "change_12m_pct": 7.12
+      },
+      {
+        "symbol": "TWD=X",
+        "label": "美元／台幣",
+        "category": "匯率",
+        "source": "Yahoo Finance",
+        "status": "available",
+        "as_of": "2026-11-27",
+        "latest": 32.92,
+        "change_3m_pct": 3.5,
+        "change_6m_pct": 4.68,
+        "change_12m_pct": 4.87
+      },
+      {
+        "symbol": "DX-Y.NYB",
+        "label": "美元指數 DXY",
+        "category": "金融條件",
+        "source": "Yahoo Finance",
+        "status": "available",
+        "as_of": "2026-11-27",
+        "latest": 104.01,
+        "change_3m_pct": 4.89,
+        "change_6m_pct": 4.84,
+        "change_12m_pct": 4.43
+      },
+      {
+        "symbol": "^TNX",
+        "label": "美國 10 年期公債殖利率",
+        "category": "利率",
+        "source": "Yahoo Finance",
+        "status": "available",
+        "as_of": "2026-11-27",
+        "latest": 4.94,
+        "change_3m_bps": 26,
+        "change_6m_bps": 45,
+        "change_12m_bps": 94
+      }
+    ]
+  },
+  "news": [],
+  "risk_indicators": {
+    "vix": "-",
+    "vix_trend": "",
+    "usd_twd": "-",
+    "usd_trend": ""
+  }
+}

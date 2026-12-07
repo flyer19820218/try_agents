@@ -1,172 +1,35 @@
 {
-  "updated_at_utc": "2026-12-06 10:14:30 (TW)",
-  "title": "台灣長線總經觀察 2026-12-06",
-  "report_type": "weekly_macro",
+  "updated_at_utc": "2026-12-07 10:27:47 (TW)",
+  "title": "每日重大財經新聞 2026-12-07",
+  "report_type": "daily_major_news",
   "model": "gemini-2.5-flash",
   "model_requested": "gemini-2.5-flash",
   "gemini_requests_this_run": 1,
   "generation_status": "generated",
   "generation_error": null,
-  "report": "🧭 【本期核心判讀】\n事實：聯邦基金利率為 3.88%（2026-11-01），美國 CPI 年增率為 4.08%（2026-10-01），美國失業率為 4.00%（2026-11-01）。\n暫時判讀：此為暫時判讀，認為經濟活動尚未出現全面收縮，但融資成本與價格水準處於特定水位，可能壓抑後續擴張速度。\n推翻條件：未來一季若聯邦基金利率下降且美國失業率上升超過 0.5 個百分點，上述暫時判讀將被推翻。\n\n🧾 【四個儀表：事實、判讀、推翻條件】\n成長：\n事實：美國工業生產年增率為 1.66%（2026-10-01），約三個月變動 +0.74 個百分點。\n暫時判讀：資料較符合生產活動維持緩慢擴張的狀態，不可把單一工業生產指標當成整體經濟結論。\n推翻條件：下一季美國工業生產年增率轉為負值。\n\n通膨：\n事實：美國核心 CPI 年增率為 2.87%（2026-10-01），約三個月變動 +0.40 個百分點。\n暫時判讀：資料較符合價格增幅處於高於過往平均之狀態，不可把核心 CPI 當成全面物價水準的唯一代表。\n推翻條件：下一季美國核心 CPI 年增率連續三個月下降。\n\n貨幣政策：\n事實：聯邦基金利率為 3.88%（2026-11-01），約三個月變動 +0.25 個百分點。\n暫時判讀：資料較符合政策利率維持在限制性水準之狀態，不可將其直接對應為企業融資成本的實際上限。\n推翻條件：下一季聯邦基金利率出現調降。\n\n金融條件：\n事實：美債 10Y−2Y 利差為 0.22 百分點（2026-12-04），約三個月變動 -0.03 百分點。\n暫時判讀：資料較符合殖利率曲線維持正斜率之狀態，不可把利差縮小直接解讀為信用市場緊縮。\n推翻條件：下一季美債 10Y−2Y 利差轉為負值。\n\n📈 【趨勢是否互相支持】\n第一組：美國 10 年期公債殖利率 12m 變動 +96bp（資料日 2026-12-04）與美國核心 CPI 年增率約三個月變動 +0.40 個百分點（資料日 2026-10-01）。\n事實／暫時判讀：兩者皆呈現上升方向，此為暫時判讀，顯示市場長期借貸成本與物價變動方向一致；不能推出兩者存在直接的單向因果關係。\n\n第二組：S&P 500 3m 變動 -5.82%（資料日 2026-12-04）與美國工業生產年增率約三個月變動 +0.74 個百分點（資料日 2026-10-01）。\n事實／暫時判讀：市場價格下跌而實體生產數據上升，此為暫時判讀，顯示資產價格與總體經濟實體數據呈現方向不一致；由於資料頻率不同，不能推出實體經濟已經衰退。\n\n第三組：美元指數 DXY 3m 變動 +5.96%（資料日 2026-12-04）與聯邦基金利率約三個月變動 +0.25 個百分點（資料日 2026-11-01）。\n事實／暫時判讀：兩者在三個月期間皆呈現上升，此為暫時判讀，顯示匯率走勢與政策利率水準變動一致；不能推出美元升值僅由政策利率單一因素決定。\n\n🇹🇼 【台灣傳導：事實與驗證】\n全球需求：\n外部事實 → 美國工業生產年增率為 1.66%（2026-10-01）。\n可能傳導 → 外部生產活動擴張可能透過供應鏈傳導至出口訂單與整體出口循環。\n仍待驗證 → 需觀察後續海關出口實質數據是否同步回升。\n\n匯率：\n外部事實 → 美元指數 DXY 3m 變動 +5.96%，美元／台幣 3m 變動 +3.76%（2026-12-04）。\n可能傳導 → 美元走強可能增加進口原物料成本，並改變台幣計價之進出口廠商毛利結構。\n仍待驗證 → 需觀察進口物價指數與廠商實際成本轉嫁能力。\n\n資金成本：\n外部事實 → 美國 10 年期公債殖利率 12m 變動 +96bp（2026-12-04）。\n可能傳導 → 全球主要市場殖利率上升可能推升海外美元融資成本，影響跨國企業的資金調度條件。\n仍待驗證 → 需觀察本地銀行授信利率與企業實質融資額度變化。\n\n⚖️ 【資料不能告訴我們什麼】\n1. FRED 的經濟資料（如 CPI、工業生產）發布頻率為月度，且具有數周至數月的落後性，無法即時反映當前每日的經濟動態。\n2. Yahoo Finance 的市場價格（如 S&P 500、美元指數）為高頻連續交易數據，與低頻的總體經濟實體數據在頻率上存在根本差異，價格波動不等於經濟基本面的即時變化。\n3. 總體經濟指標間的同向或反向變動僅代表相關性，無法直接證明因果關係，且資料中未包含中小企業營運與民間非官方信用擴張的完整細節。\n\n🔎 【未來一季追蹤清單】\n1. 美國核心 CPI 年增率是否連續三個月維持在 2.87% 以上。\n2. 美國失業率是否突破 4.20% 或跌破 3.80%。\n3. 美國 10 年期公債殖利率的 3 個月變動方向。\n4. 美元／台幣匯率的 3 個月變動方向是否持續高於 32.50。\n\n🏫 【曉臻財經小教室】\n今日單字：【實質利率】\n兩句白話說明定義與最常見的錯誤解讀：實質利率是指nominal interest rate（名目利率）扣除inflation rate（通膨率）後的真實借貸成本。最常見的錯誤解讀是直接把中央銀行的政策利率當成實質利率，忽略了物價變動對購買力與真實債務負擔的影響。\n\n長線資產配置重在理解總經結構，而非短期價格波動。",
+  "report": "📰 【今日一則重大財經新聞】\n標題：解密國際／美國就業三溫暖 Fed 利率四劇本走著瞧 | 精選觀點 | 專欄 - 經濟日報\n來源：經濟日報｜發布：2026-12-07 09:52（台灣時間）\n觀察類別：全球需求／貿易環境\n原文：[開啟原始報導](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ySk1sYVJ2b0wzSkhDMmZsWmpxTGdVYk16MUlZM2JTQzY4a3NaTDUwdnlvZS02RlNjTElSTUZndlZfeXlwMXhsYTIySl9XVEdNWDVabGZ3d0drVS0y?oc=5)\n\n🎯 【為何選這一則】\n事件事實：經濟日報於 2026 年 12 月 7 日發布專欄文章，探討美國就業數據表現呈現三溫暖狀態，並分析聯準會（Fed）在利率政策上面臨的多種可能路徑。\n\n資料來源：經濟日報公開之「解密國際／美國就業三溫暖 Fed 利率四劇本走著瞧」專欄。由於原文擷取功能限制，實際可供檢視之公開資訊僅限於該文章之標題與摘要。\n\n它屬於哪一種宏觀問題：這屬於典型的貨幣政策與勞動市場動態評估問題，探討央行在面對複雜經濟訊號時，如何調整利率走向與評估經濟前景。\n\n🧭 【暫時判讀】\n從標題與摘要來看，文章直接指出美國就業市場呈現多變的狀態，並推演聯準會後續利率決策可能存在四種不同的情境劇本。由於無法讀取內文，目前僅能得知標題所揭示的方向，尚無法確認具體的就業數據細節、各劇本的觸發條件與政策機率分配。\n\n若要理解其傳導機制，通常勞動市場的強弱會牽動薪資與消費變化，進而影響通膨預期，並透過聯準會的利率決策影響全球金融環境與資產訂價。若後續聯準會官員公開談話或非農就業報告證實特定劇本，可能透過利率預期的調整，進一步牽動全球債券殖利率與資金流向。\n\n哪一項公開資料或決策可驗證：這項暫時假說可透過聯準會下次利率會議的決議聲明、點陣圖（Dot Plot）分布，以及美國勞工部公布的就業與通膨數據來進行驗證。\n\n🇹🇼 【台灣的觀察角度】\n對於長期投資人而言，美國利率政策的轉折將直接牽動全球資金成本與美元融資環境。若美國利率維持高檔或調整路徑不如預期，可能透過國際資本流動與美元匯率波動，影響台灣金融市場的資金條件與進口成本。\n\n另一方面，美國就業與經濟動能的變化，也將透過全球終端需求傳導至台灣的出口循環。若美國就業與消費需求降溫，可能經由訂單與出貨數據反映在台灣的外銷表現上。不過，這些傳導仍需視實際公布的總經數據而定，不能直接將文章標題視為台灣出口已發生變化的結果。\n\n⚖️ 【不能推出什麼】\n一、資料沒說什麼：來源未提供四種劇本的具體內容、各劇本發生的機率、聯準會官員的個別投票意向，以及詳細的就業數據數字。\n\n二、這則新聞不能判定什麼：不能判定聯準會下一次會議一定會降息或升息，亦不能判定美國經濟將走向軟著陸或硬著陸。\n\n三、什麼反向事實會削弱此判讀：若後續公布的勞動與通膨數據顯示經濟大幅過熱或急速冰凍，使得市場對利率走勢的預期完全偏離現有框架，將削弱對多重劇本分析的適用性。\n\n🔎 【接下來追蹤】\n一、美國勞工部公布的最新非農就業與失業率數據：用以確認勞動市場是否持續呈現文章所稱的三溫暖狀態。\n\n二、聯準會官員在公開場合的政策談話：用以觀察決策者對四種利率劇本的偏好與評估標準。\n\n三、美國消費者物價指數（CPI）與生產者物價指數（PPI）年增率：用以檢視通膨壓力是否支持特定的利率調整路徑。\n\n四、美國公債殖利率曲線的斜率變化：用以驗證債券市場對聯準會未來利率路徑的定價是否發生結構性改變。\n\n🏫 【曉臻財經小教室】\n今日單字：【殖利率曲線】\n定義：殖利率曲線是指將不同到期期限的債券殖利率繪製成的一條曲線，通常用來顯示短期與長期利率之間的關係。\n與今日事件的關係：當市場對聯準會利率劇本出現不同預期時，短天期與長天期利率的反應不同，會直接導致殖利率曲線的陡峭化或平坦化。\n最常見的錯誤解讀：誤以為殖利率曲線的特定形狀能準確預測未來經濟衰退發生的精確日期與幅度。\n\n冷靜提醒，資訊不足時切莫擴大解讀。",
   "narration": {
     "status": "ready",
     "voice": "zh-TW-HsiaoChenNeural",
     "release_tag": "xiaozhen-narration",
-    "asset_name": "xiaozhen-weekly-macro-2026-12-06.mp3",
-    "local_path": "data/audio/xiaozhen-weekly-macro-2026-12-06.mp3",
-    "public_url": "https://github.com/flyer19820218/try_agents/releases/download/xiaozhen-narration/xiaozhen-weekly-macro-2026-12-06.mp3?v=20261206101430"
+    "asset_name": "xiaozhen-daily-major-news-2026-12-07.mp3",
+    "local_path": "data/audio/xiaozhen-daily-major-news-2026-12-07.mp3",
+    "public_url": "https://github.com/flyer19820218/try_agents/releases/download/xiaozhen-narration/xiaozhen-daily-major-news-2026-12-07.mp3?v=20261207102747"
   },
-  "macro_snapshot": {
-    "economic_indicators": [
-      {
-        "id": "CPIAUCSL",
-        "label": "美國 CPI 年增率",
-        "unit": "%",
-        "source": "FRED",
-        "source_url": "https://fred.stlouisfed.org/series/CPIAUCSL",
-        "status": "available",
-        "as_of": "2026-10-01",
-        "latest": 337.48,
-        "display_value": 4.08,
-        "display_label": "年增率",
-        "change_3m": 0.78,
-        "change_3m_unit": "個百分點"
-      },
-      {
-        "id": "CPILFESL",
-        "label": "美國核心 CPI 年增率",
-        "unit": "%",
-        "source": "FRED",
-        "source_url": "https://fred.stlouisfed.org/series/CPILFESL",
-        "status": "available",
-        "as_of": "2026-10-01",
-        "latest": 339.9,
-        "display_value": 2.87,
-        "display_label": "年增率",
-        "change_3m": 0.4,
-        "change_3m_unit": "個百分點"
-      },
-      {
-        "id": "UNRATE",
-        "label": "美國失業率",
-        "unit": "%",
-        "source": "FRED",
-        "source_url": "https://fred.stlouisfed.org/series/UNRATE",
-        "status": "available",
-        "as_of": "2026-11-01",
-        "latest": 4.0,
-        "display_value": 4.0,
-        "display_label": "最新值",
-        "change_3m": -0.1,
-        "change_3m_unit": "個百分點"
-      },
-      {
-        "id": "INDPRO",
-        "label": "美國工業生產年增率",
-        "unit": "%",
-        "source": "FRED",
-        "source_url": "https://fred.stlouisfed.org/series/INDPRO",
-        "status": "available",
-        "as_of": "2026-10-01",
-        "latest": 102.24,
-        "display_value": 1.66,
-        "display_label": "年增率",
-        "change_3m": 0.74,
-        "change_3m_unit": "個百分點"
-      },
-      {
-        "id": "FEDFUNDS",
-        "label": "聯邦基金利率",
-        "unit": "%",
-        "source": "FRED",
-        "source_url": "https://fred.stlouisfed.org/series/FEDFUNDS",
-        "status": "available",
-        "as_of": "2026-11-01",
-        "latest": 3.88,
-        "display_value": 3.88,
-        "display_label": "最新值",
-        "change_3m": 0.25,
-        "change_3m_unit": "個百分點"
-      },
-      {
-        "id": "T10Y2Y",
-        "label": "美債 10Y−2Y 利差",
-        "unit": "百分點",
-        "source": "FRED",
-        "source_url": "https://fred.stlouisfed.org/series/T10Y2Y",
-        "status": "available",
-        "as_of": "2026-12-04",
-        "latest": 0.22,
-        "display_value": 0.22,
-        "display_label": "最新值",
-        "change_3m": -0.03,
-        "change_3m_unit": "百分點"
-      }
-    ],
-    "market_trends": [
-      {
-        "symbol": "^TWII",
-        "label": "台灣加權指數",
-        "category": "市場",
-        "source": "Yahoo Finance",
-        "status": "available",
-        "as_of": "2026-12-04",
-        "latest": 40963.46,
-        "change_3m_pct": -10.67,
-        "change_6m_pct": -11.83,
-        "change_12m_pct": 47.39
-      },
-      {
-        "symbol": "^GSPC",
-        "label": "S&P 500",
-        "category": "市場",
-        "source": "Yahoo Finance",
-        "status": "available",
-        "as_of": "2026-12-04",
-        "latest": 7297.07,
-        "change_3m_pct": -5.82,
-        "change_6m_pct": -3.4,
-        "change_12m_pct": 6.53
-      },
-      {
-        "symbol": "TWD=X",
-        "label": "美元／台幣",
-        "category": "匯率",
-        "source": "Yahoo Finance",
-        "status": "available",
-        "as_of": "2026-12-04",
-        "latest": 32.92,
-        "change_3m_pct": 3.76,
-        "change_6m_pct": 4.57,
-        "change_12m_pct": 4.83
-      },
-      {
-        "symbol": "DX-Y.NYB",
-        "label": "美元指數 DXY",
-        "category": "金融條件",
-        "source": "Yahoo Finance",
-        "status": "available",
-        "as_of": "2026-12-04",
-        "latest": 104.9,
-        "change_3m_pct": 5.96,
-        "change_6m_pct": 5.4,
-        "change_12m_pct": 6.12
-      },
-      {
-        "symbol": "^TNX",
-        "label": "美國 10 年期公債殖利率",
-        "category": "利率",
-        "source": "Yahoo Finance",
-        "status": "available",
-        "as_of": "2026-12-04",
-        "latest": 5.02,
-        "change_3m_bps": 26,
-        "change_6m_bps": 53,
-        "change_12m_bps": 96
-      }
-    ]
-  },
-  "news": [],
+  "macro_snapshot": {},
+  "news": [
+    {
+      "title": "解密國際／美國就業三溫暖 Fed 利率四劇本走著瞧 | 精選觀點 | 專欄 - 經濟日報",
+      "summary": "解密國際／美國就業三溫暖 Fed 利率四劇本走著瞧 | 精選觀點 | 專欄 經濟日報",
+      "source": "經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ySk1sYVJ2b0wzSkhDMmZsWmpxTGdVYk16MUlZM2JTQzY4a3NaTDUwdnlvZS02RlNjTElSTUZndlZfeXlwMXhsYTIySl9XVEdNWDVabGZ3d0drVS0y?oc=5",
+      "published_at": "2026-12-07 09:52（台灣時間）",
+      "category": "全球總經",
+      "importance_score": 4,
+      "id": 1,
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ySk1sYVJ2b0wzSkhDMmZsWmpxTGdVYk16MUlZM2JTQzY4a3NaTDUwdnlvZS02RlNjTElSTUZndlZfeXlwMXhsYTIySl9XVEdNWDVabGZ3d0drVS0y?oc=5"
+    }
+  ],
   "risk_indicators": {
     "vix": "-",
     "vix_trend": "",

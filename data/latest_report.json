@@ -1,35 +1,172 @@
 {
-  "updated_at_utc": "2026-12-26 09:04:51 (TW)",
-  "title": "每日重大財經新聞 2026-12-26",
-  "report_type": "daily_major_news",
+  "updated_at_utc": "2026-12-27 08:34:09 (TW)",
+  "title": "台灣長線總經觀察 2026-12-27",
+  "report_type": "weekly_macro",
   "model": "gemini-2.5-flash",
   "model_requested": "gemini-2.5-flash",
   "gemini_requests_this_run": 1,
   "generation_status": "generated",
   "generation_error": null,
-  "report": "📰 【今日一則重大財經新聞】\n標題：經濟部次長何晉滄參訪台中精機對美關稅取得好成果助攻機械業出口- 商情 - 工商時報\n來源：工商時報｜發布：2026-12-24 18:56（台灣時間）\n觀察類別：全球需求／貿易環境\n原文：[開啟原始報導](https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtV3V5N0tXQVNXcy1oXzdzNjl5ZW81QlQ4OUVDek5VOUJsQVkzZm5TTEIwYWJIY0ctaldXeXE0Nk1iMmxxUnNoOWVYV3lrbkMwWkVWUkRUUmNPRkhwVXQw?oc=5)\n\n🎯 【為何選這一則】\n\n經濟部次長何晉滄近日前往台中精機進行參訪行程，針對美國關稅議題對外表示取得好成果，並認為有助於推升機械產業的出口表現。\n\n資料來源為工商時報於 2026 年 12 月 24 日發布的公開報導，屬於總體經濟政策與特定產業出口環境的互動議題。\n\n由於公開原文無法讀取，本研究僅能依據有限的 RSS 中繼資料與標題摘要進行分析，探討政策發言與實質出口數據之間的宏觀傳導與限制。\n\n\n🧭 【暫時判讀】\n\n官員公開表示對美關稅取得成果並助攻機械出口，直接改變的是市場對特定產業外部貿易障礙的政策預期，然而具體的關稅降幅或雙邊協議條文，來源並未提供。\n\n若此項政策宣示對應實質貿易成本下降，可能經由降低機械設備在美國市場的相對價格，進一步提升海外訂單能見度。\n\n未來須透過官方每月的海關進出口貿易統計，以及機械公會公布的外銷訂單金額，來驗證出口數據是否出現實質成長。\n\n\n🇹🇼 【台灣的觀察角度】\n\n在台灣的外部環境中，機械設備出口屬於對外貿易與全球資本支出循環的一環。\n\n若美國對機械類產品的關稅負擔減輕，可能透過降低終端買家的採購成本，改善台灣整體出口商品的價格競爭力；同時，外銷結匯帶來的美元資金流入，也可能牽動國內外匯市場與相關出口廠商的營收表現。\n\n投資人應持續追蹤整體出口循環與進口成本的變化，不宜將單一官員的參訪談話直接視為台灣總體經濟的既定成果。\n\n\n⚖️ 【不能推出什麼】\n\n第一，來源未提供具體的關稅調降幅度、生效日期與涵蓋的機械產品清單。\n第二，這則新聞不能判定整體機械產業的獲利能力已經獲得改善，因為原物料成本與匯率波動仍具不確定性。\n第三，若未來美國相關貿易政策出現反覆或保護主義升溫，將直接削弱「關稅取得好成果」的推論基礎。\n\n\n🔎 【接下來追蹤】\n\n1. 要看財政部公布的每月進出口貿易統計中，機械類產品的出口金額與年增率變化；為何它能確認或推翻上段機制：用以檢視出口循環是否真實反映政策助攻效果。\n2. 要看經濟部後續是否公布具體的對美關稅協議細節與官方文件；為何它能確認或推翻上段機制：用以補足來源未提供的政策實際內容。\n3. 要看台中精機及相關機械大廠的公開營收數據；為何它能確認或推翻上段機制：用以驗證個別企業的出口動能是否實質擴張。\n4. 要看新台幣對美元匯率的波動情形；為何它能確認或推翻上段機制：用以評估匯率因素是否抵銷了關稅成本下降的優勢。\n\n\n🏫 【曉臻財經小教室】\n今日單字：【資產配置】\n資產配置是指將資金分散投入不同性質的資產類別，以降低單一風險。它與今日事件的關係在於，外部貿易政策變動可能影響特定產業，透過資產配置能避免過度集中單一風險。最常見的錯誤解讀是把它當成追求短期最高報酬的操盤工具。\n\n冷靜面對資訊，理性評估風險。",
+  "report": "🧭 【本期核心判讀】\n事實：美國 CPI 年增率為 3.73%（2026-11-01）、聯邦基金利率為 3.88%（2026-11-01）、台灣加權指數 3m 變動為 -21.01%（2026-12-24）。\n暫時判讀：這只是目前的暫時假說：成長與就業數據尚無急遽惡化跡象，但通膨與資金成本處於相對高位，可能對資產評價造成持續壓力。\n推翻條件：若未來一季美國失業率顯著上升超過 0.5 個百分點，或聯邦基金利率出現連續調降，此暫時判讀將被推翻。\n\n🧾 【四個儀表：事實、判讀、推翻條件】\n成長\n事實：美國工業生產年增率 1.84%（2026-11-01），約三個月變動 +0.53 個百分點；美國失業率 4.00%（2026-11-01），約三個月變動 -0.10 個百分點。\n暫時判讀：資料較符合實體經濟活動維持穩定、未出現立即性衰退的狀態，但不可把單一工業生產指標當成整體經濟結論。\n推翻條件：下一季美國工業生產年增率轉為負值。\n\n通膨\n事實：美國 CPI 年增率 3.73%，約三個月變動 +0.38 個百分點；核心 CPI 年增率 2.93%，約三個月變動 +0.48 個百分點（資料日皆為 2026-11-01）。\n暫時判讀：資料較符合物價年增率處於正向擴張且近期微幅上升的狀態，但不可把物價指標當成全面景氣結論。\n推翻條件：下一季美國核心 CPI 年增率連續三個月下降。\n\n貨幣政策\n事實：聯邦基金利率為 3.88%（2026-11-01），約三個月變動 +0.25 個百分點；美債 10Y−2Y 利差 0.19 百分點（2026-12-24），約三個月變動 -0.25 百分點。\n暫時判讀：資料較符合政策利率維持於特定水位且殖利率曲線略見變化的狀態，但不可把利率水準當成資金寬鬆與否的唯一結論。\n推翻條件：下一季聯邦基金利率出現顯著下調。\n\n金融條件\n事實：美元指數 DXY 12m 變動 +8.29%，美國 10 年期公債殖利率 12m 變動 +86bp（資料日皆為 2026-12-24）。\n暫時判讀：資料較符合融資成本與美元匯率較一年前走高的狀態，但不可把價格指數當成整體金融風險的結論。\n推翻條件：下一季美元指數出現大幅回落超過 5%。\n\n📈 【趨勢是否互相支持】\n第一組：美國 10 年期公債殖利率 12m 變動 +86bp 與美國 10 年期公債殖利率最近值 5.03（2026-12-24）。事實：長端利率呈現年對年上升。暫時判讀：這反映資金成本在過去一年顯著走高。不能推出什麼：不能推出未來利率必然持續上升的因果結論。\n第二組：美國 CPI 年增率 3m 變動 +0.38 個百分點（2026-11-01）與 S&P 500 之 3m 變動 -3.57%（2026-12-24）。事實：通膨年增率短期微升，股市價格短期下跌。暫時判讀：兩者在 3 個月區間呈現價格回檔與通膨上升的資料一致性。不能推出什麼：由於發布頻率不同，不能直接推論通膨上升是導致股市下跌的唯一必然因果。\n第三組：美元／台幣 12m 變動 +4.74%（2026-12-26）與美元指數 DXY 12m 變動 +8.29%（2026-12-24）。事實：兩者在 12 個月內皆呈現同步上升。暫時判讀：兩者在方向上相互支持，反映美元相對多數貨幣走強。不能推出什麼：不能推出台幣匯率變動完全由美元指數單一因素決定的因果關係。\n\n🇹🇼 【台灣傳導：事實與驗證】\n全球需求\n外部事實：美國工業生產年增率為 1.84%（2026-11-01）。\n可能傳導：海外生產與需求擴張，可能透過貿易與供應鏈傳導至台灣的外銷訂單與出口循環，這僅是暫時判讀。\n仍待驗證：尚須觀察台灣後續實際出口金額與海關進出口統計數據是否同步回溫。\n\n匯率\n外部事實：美元指數 DXY 最近值為 106.06（2026-12-24），美元／台幣 3m 變動為 +3.70%（2026-12-26）。\n可能傳導：美元走強可能推升台灣進口原物料的成本，並影響進口商的採購支出，這僅是暫時判讀。\n仍待驗證：尚須觀察進口物價指數與新台幣兌美元的後續波段方向來驗證。\n\n資金成本\n外部事實：美國 10 年期公債殖利率最近值為 5.03（2026-12-24），12m 變動為 +86bp。\n可能傳導：全球美元融資利率維持相對高檔，可能透過國際金融市場傳導至國內企業的外幣融資成本，這僅是暫時判讀。\n仍待驗證：尚須觀察國內企業實際發行外幣債券之利率與銀行授信利率的變化。\n\n⚖️ 【資料不能告訴我們什麼】\n1. FRED 經濟數據（如 CPI 與工業生產）之資料日為 2026-11-01，與 Yahoo Finance 市場價格（如股市與殖利率）之資料日 2026-12-24 存在時間差，資料發布頻率與時間點不同，無法直接對應即時互動。\n2. 總體經濟指標與市場價格之間呈現的正負向變動僅代表相關性，不等於具備絕對的因果推導關係。\n3. 現有資料僅涵蓋總體經濟與大盤指數，缺少台灣本土企業的實際獲利細節、民間消費細目與各產業的庫存絕對水準。\n\n🔎 【未來一季追蹤清單】\n1. 美國核心 CPI 年增率後續三個月的變動方向。\n2. 美國失業率是否突破或跌破 4.00% 的水位。\n3. 美國 10 年期與 2 年期公債殖利率曲線的 3 個月變動趨勢。\n4. 美元／台幣匯率在未來 3 個月的波段方向。\n\n🏫 【曉臻財經小教室】\n今日單字：【再平衡】\n兩句白話說明定義與最常見的錯誤解讀：再平衡是指定期檢視資產組合，將偏離原訂比例的資產部位調整回初始設定的配置權重。最常見的錯誤解讀是把它當成「預測市場高低點來賺取價差」的短線操作工具。\n\n長線配置重在紀律，而非預測短期波動。",
   "narration": {
     "status": "ready",
     "voice": "zh-TW-HsiaoChenNeural",
     "release_tag": "xiaozhen-narration",
-    "asset_name": "xiaozhen-daily-major-news-2026-12-26.mp3",
-    "local_path": "data/audio/xiaozhen-daily-major-news-2026-12-26.mp3",
-    "public_url": "https://github.com/flyer19820218/try_agents/releases/download/xiaozhen-narration/xiaozhen-daily-major-news-2026-12-26.mp3?v=20261226090451"
+    "asset_name": "xiaozhen-weekly-macro-2026-12-27.mp3",
+    "local_path": "data/audio/xiaozhen-weekly-macro-2026-12-27.mp3",
+    "public_url": "https://github.com/flyer19820218/try_agents/releases/download/xiaozhen-narration/xiaozhen-weekly-macro-2026-12-27.mp3?v=20261227083409"
   },
-  "macro_snapshot": {},
-  "news": [
-    {
-      "title": "經濟部次長何晉滄參訪台中精機對美關稅取得好成果助攻機械業出口- 商情 - 工商時報",
-      "summary": "經濟部次長何晉滄參訪台中精機對美關稅取得好成果助攻機械業出口- 商情 工商時報",
-      "source": "工商時報",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtV3V5N0tXQVNXcy1oXzdzNjl5ZW81QlQ4OUVDek5VOUJsQVkzZm5TTEIwYWJIY0ctaldXeXE0Nk1iMmxxUnNoOWVYV3lrbkMwWkVWUkRUUmNPRkhwVXQw?oc=5",
-      "published_at": "2026-12-24 18:56（台灣時間）",
-      "category": "台灣外部環境",
-      "importance_score": 4,
-      "id": 1,
-      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtV3V5N0tXQVNXcy1oXzdzNjl5ZW81QlQ4OUVDek5VOUJsQVkzZm5TTEIwYWJIY0ctaldXeXE0Nk1iMmxxUnNoOWVYV3lrbkMwWkVWUkRUUmNPRkhwVXQw?oc=5"
-    }
-  ],
+  "macro_snapshot": {
+    "economic_indicators": [
+      {
+        "id": "CPIAUCSL",
+        "label": "美國 CPI 年增率",
+        "unit": "%",
+        "source": "FRED",
+        "source_url": "https://fred.stlouisfed.org/series/CPIAUCSL",
+        "status": "available",
+        "as_of": "2026-11-01",
+        "latest": 337.2,
+        "display_value": 3.73,
+        "display_label": "年增率",
+        "change_3m": 0.38,
+        "change_3m_unit": "個百分點"
+      },
+      {
+        "id": "CPILFESL",
+        "label": "美國核心 CPI 年增率",
+        "unit": "%",
+        "source": "FRED",
+        "source_url": "https://fred.stlouisfed.org/series/CPILFESL",
+        "status": "available",
+        "as_of": "2026-11-01",
+        "latest": 340.73,
+        "display_value": 2.93,
+        "display_label": "年增率",
+        "change_3m": 0.48,
+        "change_3m_unit": "個百分點"
+      },
+      {
+        "id": "UNRATE",
+        "label": "美國失業率",
+        "unit": "%",
+        "source": "FRED",
+        "source_url": "https://fred.stlouisfed.org/series/UNRATE",
+        "status": "available",
+        "as_of": "2026-11-01",
+        "latest": 4.0,
+        "display_value": 4.0,
+        "display_label": "最新值",
+        "change_3m": -0.1,
+        "change_3m_unit": "個百分點"
+      },
+      {
+        "id": "INDPRO",
+        "label": "美國工業生產年增率",
+        "unit": "%",
+        "source": "FRED",
+        "source_url": "https://fred.stlouisfed.org/series/INDPRO",
+        "status": "available",
+        "as_of": "2026-11-01",
+        "latest": 102.29,
+        "display_value": 1.84,
+        "display_label": "年增率",
+        "change_3m": 0.53,
+        "change_3m_unit": "個百分點"
+      },
+      {
+        "id": "FEDFUNDS",
+        "label": "聯邦基金利率",
+        "unit": "%",
+        "source": "FRED",
+        "source_url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+        "status": "available",
+        "as_of": "2026-11-01",
+        "latest": 3.88,
+        "display_value": 3.88,
+        "display_label": "最新值",
+        "change_3m": 0.25,
+        "change_3m_unit": "個百分點"
+      },
+      {
+        "id": "T10Y2Y",
+        "label": "美債 10Y−2Y 利差",
+        "unit": "百分點",
+        "source": "FRED",
+        "source_url": "https://fred.stlouisfed.org/series/T10Y2Y",
+        "status": "available",
+        "as_of": "2026-12-24",
+        "latest": 0.19,
+        "display_value": 0.19,
+        "display_label": "最新值",
+        "change_3m": -0.25,
+        "change_3m_unit": "百分點"
+      }
+    ],
+    "market_trends": [
+      {
+        "symbol": "^TWII",
+        "label": "台灣加權指數",
+        "category": "市場",
+        "source": "Yahoo Finance",
+        "status": "available",
+        "as_of": "2026-12-24",
+        "latest": 38040.02,
+        "change_3m_pct": -21.01,
+        "change_6m_pct": -19.24,
+        "change_12m_pct": 34.37
+      },
+      {
+        "symbol": "^GSPC",
+        "label": "S&P 500",
+        "category": "市場",
+        "source": "Yahoo Finance",
+        "status": "available",
+        "as_of": "2026-12-24",
+        "latest": 7430.93,
+        "change_3m_pct": -3.57,
+        "change_6m_pct": 0.89,
+        "change_12m_pct": 7.54
+      },
+      {
+        "symbol": "TWD=X",
+        "label": "美元／台幣",
+        "category": "匯率",
+        "source": "Yahoo Finance",
+        "status": "available",
+        "as_of": "2026-12-26",
+        "latest": 32.98,
+        "change_3m_pct": 3.7,
+        "change_6m_pct": 3.69,
+        "change_12m_pct": 4.74
+      },
+      {
+        "symbol": "DX-Y.NYB",
+        "label": "美元指數 DXY",
+        "category": "金融條件",
+        "source": "Yahoo Finance",
+        "status": "available",
+        "as_of": "2026-12-24",
+        "latest": 106.06,
+        "change_3m_pct": 4.91,
+        "change_6m_pct": 4.59,
+        "change_12m_pct": 8.29
+      },
+      {
+        "symbol": "^TNX",
+        "label": "美國 10 年期公債殖利率",
+        "category": "利率",
+        "source": "Yahoo Finance",
+        "status": "available",
+        "as_of": "2026-12-24",
+        "latest": 5.03,
+        "change_3m_bps": -9,
+        "change_6m_bps": 53,
+        "change_12m_bps": 86
+      }
+    ]
+  },
+  "news": [],
   "risk_indicators": {
     "vix": "-",
     "vix_trend": "",

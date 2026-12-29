@@ -1,33 +1,33 @@
 {
-  "updated_at_utc": "2026-12-28 08:57:03 (TW)",
-  "title": "每日重大財經新聞 2026-12-28",
+  "updated_at_utc": "2026-12-29 11:37:17 (TW)",
+  "title": "每日重大財經新聞 2026-12-29",
   "report_type": "daily_major_news",
   "model": "gemini-2.5-flash",
   "model_requested": "gemini-2.5-flash",
   "gemini_requests_this_run": 1,
-  "generation_status": "news_snapshot_fallback",
-  "generation_error": "模型暫時繁忙或額度受限",
-  "report": "📰 【今日一則重大財經新聞】\n標題：通膨衝擊不斷 多國央行主動干預 | 外媒解析 | 國際 - 經濟日報\n來源：經濟日報｜發布：2026-12-27 23:54（台灣時間）\n觀察類別：貨幣政策／資金成本\n原文：[開啟原始報導](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NWC03T2w1VXRfajJxOVYyRkowNG52VVhjak1sS0lnMXhvTjA5VkF0empjTjZxbFJVWFo2T0YxaGFrQ1FtVk5hRGtEa3pfLVI3X1NtSHlMaW1QUWIx?oc=5)\n\n🎯 【為何選這一則】\n事實：Google News RSS 收錄此標題與摘要，來源為 經濟日報。\n這則新聞被列為每日候選，因為它屬於上方的觀察類別；本次未取得 AI 研究整理。\n\n🧭 【暫時判讀】\n候選資料不足以建立可靠傳導判讀；應先閱讀原始報導與官方資料。\n驗證條件：後續官方公告或可追溯經濟數據。\n\n⚖️ 【不能推出什麼】\n- 單一標題不等於整體景氣轉折。\n- 單一新聞不足以形成交易判斷。\n\n🔎 【接下來追蹤】\n- 原始報導與官方文件。\n- 同一議題的後續數據。\n- 是否出現跨市場的一致反應。\n\n🏫 【曉臻財經小教室】\n今日單字：【景氣循環】\n總經名詞需要放回資料時間序列中理解，單一標題不能取代資料。\n\n先求證，再判讀。",
+  "generation_status": "generated",
+  "generation_error": null,
+  "report": "📰 【今日一則重大財經新聞】\n標題：日圓疲軟推升通膨風險強化市場對匯率持續走貶預期| 全球財經| 全球 - UDN\n來源：UDN｜發布：2026-12-29 02:48（台灣時間）\n觀察類別：貨幣政策／資金成本\n原文：[開啟原始報導](https://news.google.com/rss/articles/CBMiUEFVX3lxTE15amRzVlhuVUJsUVJYenl4eHVTdVBuM2pDRkxXMlY3SlJSZFo4S1IzQVYxUTVwM3ZtX1hxRmNZc2FhTC1yQ3UtR1VxR2hjUkpS?oc=5)\n\n🎯 【為何選這一則】\n事件事實：根據 UDN 於 2026-12-29 發布的全球財經報導指出，日圓疲軟推升通膨風險，並進一步強化市場對該匯率持續走貶的預期。\n\n資料來源：本篇研究取材自 Google 新聞 RSS 中繼資料與 UDN 公開平台。由於原文內容無法完整讀取，本文分析僅基於上述標題與摘要所提供的有限文字，具有高度資訊限制。\n\n它屬於哪一種宏觀問題：這屬於典型的匯率變動與輸入性通膨預期相互交織的總體經濟問題，反映出主要經濟體貨幣價值波動如何牽動國內物價感受與市場定價行為。\n\n\n🧭 【暫時判讀】\n直接改變什麼：市場對於日圓匯率的未來走勢定價出現調整，預期貶值方向獲得強化，同時國內通膨風險的感知也隨之上升。\n\n可能經由什麼機制傳導：若日圓維持疲軟狀態，可能透過進口商品與能源計價成本提高，經由成本推動管道傳導至整體物價水準；同時，匯率預期改變亦可能影響資金跨國配置行為。\n\n哪一項公開資料或決策可驗證：後續可透過官方公布的消費者物價指數年增率，以及貨幣主管機關針對匯率波動所採取的公開談話或政策調整進行驗證。\n\n\n🇹🇼 【台灣的觀察角度】\n從全球總經傳導來看，日圓匯率走貶與其通膨風險的變化，主要牽動亞洲地區的進口成本競爭格局與區域貨幣相對表現。\n\n若日本國內物價因匯率傳導而持續上揚，可能透過區域供應鏈的進口原料成本變化，間接影響台灣相關產業的進口成本結構。\n\n在美元融資與金融條件方面，亞洲主要貨幣的波動會透過區域匯市連動，影響台灣金融機構與企業在跨國資金調度時的資金成本與風險溢酬。\n\n\n⚖️ 【不能推出什麼】\n資料沒說什麼：來源未提供具體的通膨升幅數據、匯率貶值幅度、時間區間或官方具體政策干預細節。\n\n這則新聞不能判定什麼：不能判定日圓未來必然會單向走貶，亦不能推論企業獲利或整體經濟成長已受到實質損害。\n\n什麼反向事實會削弱此判讀：若後續出現官方大規模匯率干預導致日圓轉強，或者進口物價漲幅低於預期，將削弱現階段關於通膨風險強化的判讀。\n\n\n🔎 【接下來追蹤】\n1. 要看日本官方發布的最新消費者物價指數數據；為何它能確認或推翻上段機制：用以檢視日圓疲軟是否實際轉化為國內物價上揚。\n2. 要看日本貨幣主管機關的公開政策動向與匯率談話；為何它能確認或推翻上段機制：用以評估官方是否介入並改變市場匯率預期。\n3. 要看亞洲主要貨幣對美元的匯率走勢；為何它能確認或推翻上段機制：用以觀察區域匯市連動與資金流向是否符合預期。\n4. 要看進口物價相關統計報告；為何它能確認或推翻上段機制：用以確認成本推動通膨的傳導路徑是否實際發生。\n\n\n🏫 【曉臻財經小教室】\n今日單字：【通膨】\n通膨是指整體商品與服務價格在一段時間內持續普遍上漲的現象。它與今日事件的關係在於，疲軟的匯率會提高海外進口品的本國貨幣計價成本，進而構成通膨風險。市場最常見的錯誤解讀是將單一商品的價格波動直接等同於整體通膨，忽略了總體經濟結構的複雜性。\n\n保持客觀，數據說話。",
   "narration": {
     "status": "ready",
     "voice": "zh-TW-HsiaoChenNeural",
     "release_tag": "xiaozhen-narration",
-    "asset_name": "xiaozhen-daily-major-news-2026-12-28.mp3",
-    "local_path": "data/audio/xiaozhen-daily-major-news-2026-12-28.mp3",
-    "public_url": "https://github.com/flyer19820218/try_agents/releases/download/xiaozhen-narration/xiaozhen-daily-major-news-2026-12-28.mp3?v=20261228085703"
+    "asset_name": "xiaozhen-daily-major-news-2026-12-29.mp3",
+    "local_path": "data/audio/xiaozhen-daily-major-news-2026-12-29.mp3",
+    "public_url": "https://github.com/flyer19820218/try_agents/releases/download/xiaozhen-narration/xiaozhen-daily-major-news-2026-12-29.mp3?v=20261229113717"
   },
   "macro_snapshot": {},
   "news": [
     {
-      "title": "通膨衝擊不斷 多國央行主動干預 | 外媒解析 | 國際 - 經濟日報",
-      "summary": "通膨衝擊不斷 多國央行主動干預 | 外媒解析 | 國際 經濟日報",
-      "source": "經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NWC03T2w1VXRfajJxOVYyRkowNG52VVhjak1sS0lnMXhvTjA5VkF0empjTjZxbFJVWFo2T0YxaGFrQ1FtVk5hRGtEa3pfLVI3X1NtSHlMaW1QUWIx?oc=5",
-      "published_at": "2026-12-27 23:54（台灣時間）",
+      "title": "日圓疲軟推升通膨風險強化市場對匯率持續走貶預期| 全球財經| 全球 - UDN",
+      "summary": "日圓疲軟推升通膨風險強化市場對匯率持續走貶預期| 全球財經| 全球 UDN",
+      "source": "UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE15amRzVlhuVUJsUVJYenl4eHVTdVBuM2pDRkxXMlY3SlJSZFo4S1IzQVYxUTVwM3ZtX1hxRmNZc2FhTC1yQ3UtR1VxR2hjUkpS?oc=5",
+      "published_at": "2026-12-29 02:48（台灣時間）",
       "category": "全球總經",
       "importance_score": 4,
       "id": 1,
-      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NWC03T2w1VXRfajJxOVYyRkowNG52VVhjak1sS0lnMXhvTjA5VkF0empjTjZxbFJVWFo2T0YxaGFrQ1FtVk5hRGtEa3pfLVI3X1NtSHlMaW1QUWIx?oc=5"
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE15amRzVlhuVUJsUVJYenl4eHVTdVBuM2pDRkxXMlY3SlJSZFo4S1IzQVYxUTVwM3ZtX1hxRmNZc2FhTC1yQ3UtR1VxR2hjUkpS?oc=5"
     }
   ],
   "risk_indicators": {
